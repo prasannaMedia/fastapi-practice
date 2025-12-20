@@ -16,8 +16,6 @@ print(validate_user({"name": "John", "age": "25"}))  # False - age should be int
 
 
 
-
-
 import time
 from functools import wraps
 
@@ -69,15 +67,7 @@ class FileManager:
 with FileManager("test.txt", "w") as f:
     f.write("Hello World")
     
-    
-    
-    
-    
-    
-    
-    
-    
-    
+       
 class FileManager:
     """
     Context manager that:
@@ -103,19 +93,7 @@ class FileManager:
 with FileManager("test.txt", "w") as f:
     f.write("Hello World")
     
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+
 users = [
     {"name": "Alice", "age": 25, "active": True},
     {"name": "Bob", "age": 17, "active": False},
@@ -125,9 +103,6 @@ users = [
 
 # Task: Get names of active users over 18 using list comprehension
 # Expected: ["Alice", "Charlie"]
-
-
-
 
 
 def fibonacci_generator(limit: int):
@@ -144,21 +119,7 @@ for num in fibonacci_generator(100):
     
     
     
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+      
 class InvalidAgeError(Exception):
     """Custom exception for invalid age"""
     pass
@@ -213,10 +174,6 @@ books = [
 
 
 
-
-
-
-
 class Book:
     """
     Properties: title, author, price, stock
@@ -250,17 +207,6 @@ print(book1)  # "Python Basics by John Doe - $29.99 (7 in stock)"
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 from functools import reduce
 
 prices = [10.50, 20.00, 5.99, 15.75, 30.00]
@@ -271,14 +217,6 @@ prices = [10.50, 20.00, 5.99, 15.75, 30.00]
 # Task 4: Sort prices and get top 3 using lambda
 
 # One-liner challenge: do all above in single expression
-
-
-
-
-
-
-
-
 
 
 
@@ -362,16 +300,6 @@ def filter_and_sort(users: list[dict], min_age: int) -> list[dict]:
 
 
 
-
-
-
-
-
-
-
-
-
-
 def validate_password(password: str) -> tuple[bool, list[str]]:
     """
     Check password strength:
@@ -402,11 +330,6 @@ users_2025 = {"bob@example.com", "charlie@example.com", "david@example.com"}
 
 
 
-
-
-
-
-
 def require_auth(func):
     """Check if user is authenticated"""
     pass
@@ -424,10 +347,6 @@ def log_calls(func):
 @require_auth
 def process_payment(amount: float):
     return f"Processed ${amount}"
-
-
-
-
 
 
 

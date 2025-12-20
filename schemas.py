@@ -1,8 +1,5 @@
 from pydantic import BaseModel
 
-
-
-
 class UserBase(BaseModel):
     name:str
     email:str
@@ -10,3 +7,11 @@ class UserBase(BaseModel):
     
 class UserCreate(UserBase):
     pass
+
+
+
+
+class LoginRequest(BaseModel):
+    email:str
+    password:str
+    
